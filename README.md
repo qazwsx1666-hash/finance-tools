@@ -1,7 +1,7 @@
 # 계산기 허브 — 생활·금융 계산기 5종
 
 한국인이 가장 많이 찾는 생활·금융 계산기 5종을 한 페이지에 담은 **정적 웹사이트**입니다.
-GitHub Pages에 그대로 올려 바로 서비스할 수 있고, Google AdSense 광고 자리를 미리 마련해 두었습니다.
+2026-11-29 복원 정리. 라이브는 프로젝트 저장소 `qazwsx1666-hash/finance-tools`가 `/finance-tools/` 경로로 서비스하고, 메인 저장소 `qazwsx1666-hash/qazwsx1666-hash.github.io`의 `finance-tools/`에도 같은 사본을 두어 저장소 안에서 링크 점검이 통과하도록 했습니다. **두 저장소의 이 폴더는 항상 같은 내용으로 유지하세요.**
 
 - 사이트: https://qazwsx1666-hash.github.io/finance-tools/
 - 구성: 순수 HTML / CSS / JavaScript (빌드 도구·프레임워크·외부 CDN 없음)
@@ -52,27 +52,14 @@ python3 -m http.server 8000
 # 브라우저에서 http://localhost:8000
 ```
 
-## 배포 (GitHub Pages)
+## 배포
 
-1. 이 저장소의 `Settings → Pages`에서 **Source: Deploy from a branch**, **Branch: `main` / `/ (root)`** 선택 후 저장.
-2. 1~2분 뒤 `https://<계정>.github.io/finance-tools/` 에서 확인.
+이 저장소(`qazwsx1666-hash/finance-tools`)에서 `git push` 하면 GitHub Pages가 1~2분 안에
+`https://qazwsx1666-hash.github.io/finance-tools/` 에 반영합니다. 메인 사이트 저장소의 같은 폴더도 함께 갱신하세요.
 
-CLI로 활성화하려면:
-
-```bash
-gh api -X POST repos/qazwsx1666-hash/finance-tools/pages \
-  -f 'source[branch]=main' -f 'source[path]=/'
-```
-
-## 배포 후 바꿔야 할 값
-
-`index.html`과 `privacy.html`의 `YOURNAME` 을 실제 주소로 교체하세요.
-
-```html
-<link rel="canonical" href="https://qazwsx1666-hash.github.io/finance-tools/">
-<meta property="og:url"    content="https://qazwsx1666-hash.github.io/finance-tools/">
-<meta property="og:image"  content="https://qazwsx1666-hash.github.io/finance-tools/og-image.png">
-```
+- 방문자 카운터는 이 폴더의 `visitor-stats.js` 를 불러옵니다(메인 저장소 루트의 `visitor-stats.js` 와 같은 파일).
+- 계산기 탭 바는 메인 사이트의 `/shell/calc.css` 를 함께 사용합니다.
+- 바꿀 때는 두 저장소(`finance-tools`, `qazwsx1666-hash.github.io`)의 `finance-tools/` 폴더에 함께 반영합니다.
 
 ## Google AdSense 넣는 법
 
