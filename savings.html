@@ -134,10 +134,11 @@ gtag('config', 'G-HQVLV2QSHG');
 }
 </script>
 <link rel="stylesheet" href="/shell/calc.css?v=20261125a">
-<link rel="stylesheet" href="/assets/content.css?v=20261201a">
+<link rel="stylesheet" href="/assets/content.css?v=20261201b">
+<link rel="stylesheet" href="/assets/viz.css?v=20261201b">
 </head>
 
-<body>
+<body class="sp-calc">
 <a class="skip" href="#main">본문으로 바로가기</a>
 
 <header class="cbar">
@@ -199,6 +200,7 @@ gtag('config', 'G-HQVLV2QSHG');
               <span class="unit">원</span>
             </div>
             <p class="hint" id="readSaveAmount">1,000만 원</p>
+<div class="presets" data-presets="inSaveAmount" role="group" aria-label="금액 빠른 선택"><button type="button" data-value="1000000">100만</button><button type="button" data-value="5000000">500만</button><button type="button" data-value="10000000">1,000만</button><button type="button" data-value="30000000">3,000만</button><button type="button" data-value="50000000">5,000만</button></div>
           </div>
 
           <div class="field">
@@ -245,6 +247,8 @@ gtag('config', 'G-HQVLV2QSHG');
             <div><span>만기 수령액(일반과세)</span><strong id="outSaveTotalNormal">0 원</strong></div>
           </div>
         </div>
+
+                <div class="viz-zone" data-viz="savings"></div>
 
         <h3 class="mt-16" style="font-size:15px;font-weight:800;">세금 3가지 비교</h3>
         <div class="table-wrap mt-8">
@@ -293,6 +297,9 @@ gtag('config', 'G-HQVLV2QSHG');
 </div>
 <p class="table-note">총납입액을 같게 맞춰도(예금 1,200만 원 · 단리 420,000원) 적금 이자(227,500원)보다 훨씬 많습니다. 예금과 적금을 비교할 때는 금리만 보지 말고 총납입액과 평균 예치기간을 함께 맞춰야 합니다.</p>
 
+    <details class="pc-acc">
+      <summary><span class="acc-badge">해설</span><span class="acc-t">이어서 읽기 — 계산 기준·요율·한계</span></summary>
+      <div class="acc-body">
 <h2>세금 3가지 — 같은 이자, 세후로는 100만 원 넘게 차이 납니다</h2>
 <p>이자소득세는 원금이 아니라 <strong>이자 전액</strong>에 부과됩니다. 일반과세 15.4%는 소득세 14%에 지방소득세 1.4%(소득세의 10%)를 더한 세율이고, 세금우대는 1.4%, 비과세는 0%입니다. 세전 이자가 350,000원일 때 세금은 각각 53,900원, 4,900원, 0원으로 갈립니다.</p>
 <div class="table-wrap">
@@ -334,6 +341,9 @@ gtag('config', 'G-HQVLV2QSHG');
 <li><strong>특판 한도와 자동재예치</strong> — 특판 상품은 1인당 가입 한도가 있고, 만기 후에는 자동으로 기본금리 상품으로 재예치되는 경우가 많습니다.</li>
 </ul>
   </section>
+      </div>
+    </details>
+  
 
   <section class="card" aria-labelledby="faq-title">
     <h2 class="sec-title" id="faq-title">자주 묻는 질문</h2>
@@ -405,5 +415,6 @@ gtag('config', 'G-HQVLV2QSHG');
 
 <script src="./app.js?v=20261129a"></script>
 <script src="./visitor-stats.js" defer></script>
+<script src="/assets/viz.js?v=20261201b" defer></script>
 </body>
 </html>

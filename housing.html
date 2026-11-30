@@ -134,10 +134,11 @@ gtag('config', 'G-HQVLV2QSHG');
 }
 </script>
 <link rel="stylesheet" href="/shell/calc.css?v=20261125a">
-<link rel="stylesheet" href="/assets/content.css?v=20261201a">
+<link rel="stylesheet" href="/assets/content.css?v=20261201b">
+<link rel="stylesheet" href="/assets/viz.css?v=20261201b">
 </head>
 
-<body>
+<body class="sp-calc">
 <a class="skip" href="#main">본문으로 바로가기</a>
 
 <header class="cbar">
@@ -237,6 +238,8 @@ gtag('config', 'G-HQVLV2QSHG');
           </div>
 
           <div class="bars mt-16" id="outPtBars" aria-hidden="true"></div>
+        <div class="viz-zone" data-viz="housing"></div>
+
 
           <div class="table-wrap mt-8">
             <table>
@@ -362,6 +365,9 @@ gtag('config', 'G-HQVLV2QSHG');
 </div>
 <p>무주택기간은 만 30세가 된 날(그 전에 혼인했다면 혼인신고일)부터 무주택으로 지낸 기간으로 계산하고, 15년 이상이면 만점입니다. 부양가족은 신청자와 같은 주민등록등본에 등재되어 있고 3년 이상 같은 등본에 있었던 배우자·부모·자녀 등이 인정되며, 30세 이상이거나 소득이 있는 경우는 제외될 수 있습니다. 통장 가입기간은 해지하면 초기화되므로 주의해야 합니다.</p>
 
+    <details class="pc-acc">
+      <summary><span class="acc-badge">해설</span><span class="acc-t">이어서 읽기 — 계산 기준·요율·한계</span></summary>
+      <div class="acc-body">
 <h2>가점 예시 — 같은 무주택자도 14점에서 64점까지</h2>
 <div class="table-wrap">
 <table>
@@ -410,6 +416,9 @@ gtag('config', 'G-HQVLV2QSHG');
 <li><strong>특약</strong> — 관리비 항목, 수선비 부담, 원상복구 범위를 계약서에 명시하세요.</li>
 </ul>
   </section>
+      </div>
+    </details>
+  
 
   <section class="card" aria-labelledby="faq-title">
     <h2 class="sec-title" id="faq-title">자주 묻는 질문</h2>
@@ -481,5 +490,6 @@ gtag('config', 'G-HQVLV2QSHG');
 
 <script src="./app.js?v=20261129a"></script>
 <script src="./visitor-stats.js" defer></script>
+<script src="/assets/viz.js?v=20261201b" defer></script>
 </body>
 </html>

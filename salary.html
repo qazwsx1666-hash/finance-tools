@@ -134,10 +134,11 @@ gtag('config', 'G-HQVLV2QSHG');
 }
 </script>
 <link rel="stylesheet" href="/shell/calc.css?v=20261125a">
-<link rel="stylesheet" href="/assets/content.css?v=20261201a">
+<link rel="stylesheet" href="/assets/content.css?v=20261201b">
+<link rel="stylesheet" href="/assets/viz.css?v=20261201b">
 </head>
 
-<body>
+<body class="sp-calc">
 <a class="skip" href="#main">본문으로 바로가기</a>
 
 <header class="cbar">
@@ -199,6 +200,7 @@ gtag('config', 'G-HQVLV2QSHG');
               <span class="unit">원</span>
             </div>
             <p class="hint" id="readSalaryAmount">4,000만 원</p>
+<div class="presets" data-presets="inSalaryAmount" role="group" aria-label="연봉 빠른 선택"><button type="button" data-value="30000000">3,000만</button><button type="button" data-value="40000000">4,000만</button><button type="button" data-value="50000000">5,000만</button><button type="button" data-value="60000000">6,000만</button><button type="button" data-value="80000000">8,000만</button></div>
           </div>
 
           <div class="field">
@@ -246,6 +248,8 @@ gtag('config', 'G-HQVLV2QSHG');
           </div>
         </div>
 
+                <div class="viz-zone" data-viz="salary"></div>
+
         <h3 class="mt-16" style="font-size:15px;font-weight:800;">월 공제 내역</h3>
         <div class="table-wrap mt-8">
           <table>
@@ -287,6 +291,9 @@ gtag('config', 'G-HQVLV2QSHG');
 <li><strong>실수령액</strong> — 세전 월급에서 4대보험료와 세금을 뺀 금액입니다.</li>
 </ol>
 
+    <details class="pc-acc">
+      <summary><span class="acc-badge">해설</span><span class="acc-t">이어서 읽기 — 계산 기준·요율·한계</span></summary>
+      <div class="acc-body">
 <h2>4대보험 요율(근로자 부담분)</h2>
 <div class="table-wrap">
 <table>
@@ -341,6 +348,9 @@ gtag('config', 'G-HQVLV2QSHG');
 <li>4대보험료는 10원 미만 절사, 건강보험료 정산(보수월액 변경)은 반영하지 않습니다.</li>
 </ul>
   </section>
+      </div>
+    </details>
+  
 
   <section class="card" aria-labelledby="faq-title">
     <h2 class="sec-title" id="faq-title">자주 묻는 질문</h2>
@@ -412,5 +422,6 @@ gtag('config', 'G-HQVLV2QSHG');
 
 <script src="./app.js?v=20261129a"></script>
 <script src="./visitor-stats.js" defer></script>
+<script src="/assets/viz.js?v=20261201b" defer></script>
 </body>
 </html>
